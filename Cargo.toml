@@ -1,0 +1,28 @@
+[package]
+name = "facegate-attendance"
+version = "0.1.0"
+edition = "2021"
+description = "Fast, offline, pure-Rust face recognition attendance system with styled Excel sync"
+
+[dependencies]
+eframe = "0.31"
+egui = "0.31"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "bmp", "webp"] }
+nokhwa = { version = "0.10", features = ["input-native"] }
+ort = { version = "2.0.0-rc.15", features = ["load-dynamic", "api-23", "std"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+rust_xlsxwriter = "0.94"
+chrono = { version = "0.4", features = ["serde"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+rfd = "0.15"
+open = "5"
+uuid = { version = "1", features = ["v4"] }
+hmac-sha256 = "1"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "symbols"

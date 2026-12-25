@@ -1,0 +1,33 @@
+# Rust build artifacts
+/target/
+
+# Compiled binaries & runtime DLLs (downloaded via download_assets.ps1 or built locally)
+/*.exe
+/*.dll
+
+# Large ONNX model weights (downloaded via download_assets.ps1)
+/models/*.onnx
+
+# Runtime attendance database, Excel logs, personal thumbnails, unknown snapshots & admin credentials
+/data/
+*.db
+*.db-wal
+*.db-shm
+*.xlsx
+*.xlsx.tmp
+/selftest_report.txt
+
+# Raw source icon (processed transparent assets live in /assets/)
+/facegen icon.jpeg
+
+# Local env & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

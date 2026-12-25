@@ -83,9 +83,16 @@ Unlike Electron or heavy Python/cloud stacks, FaceGate compiles into a **~10 MB 
 
 ---
 
-## Quick Start (Clone & Build)
+## Quick Start
 
-### Prerequisites (build machine only)
+### Option A — Ready-to-Run Download (No Build Required)
+1. Download **`FaceGate-v1.0.0-win64-portable.zip`** (~58 MB) from the [Latest Release](https://github.com/sohrabansari990/facegate-attendance/releases/latest).
+2. Extract it to any folder on a Windows 10/11 (64-bit) PC or laptop.
+3. Double-click **`facegate-attendance.exe`** — no Rust, Python, or Build Tools needed!
+
+### Option B — Clone & Build from Source
+
+#### Prerequisites (build machine only)
 - **Windows 10 / 11 (x64)**
 - **Rust** (`rustup` stable MSVC): https://rustup.rs/
 - **Visual Studio 2022 Build Tools** with **Desktop development with C++** + Windows 10/11 SDK: https://visualstudio.microsoft.com/visual-cpp-build-tools/
